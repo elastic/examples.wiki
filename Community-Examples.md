@@ -1,0 +1,1 @@
+Have you built a neat demonstration using the Elastic Stack and want to publicise it? PRs against this wiki with a link are very, very welcome!

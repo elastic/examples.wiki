@@ -13,4 +13,6 @@ These demos have been built by staff members of Elastic. Please feel free to vie
  - [Parisian Accident data, by Baha Azarmi](https://github.com/bahaaldine/elasticsearch-paris-accidentology-demo/)
 
     Data containing traffic accidents occurring in Paris.
-    
+ - [US Domestic Flight data, by Loek van Gool](https://github.com/loekvangool/flights-demo)
+
+    US Domestic Flights ETL flow with weather, geo, delays, airlines for the country's top 5 airports.
